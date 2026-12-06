@@ -13,4 +13,4 @@
 
 ## version 101
 
--App is working (dev) now so lets start to work on this case.
+-App is working (dev) now so lets start to work on this case. I have to create first a plan, how i contert python tkinter app to react native app
